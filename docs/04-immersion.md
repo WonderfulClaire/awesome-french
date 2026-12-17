@@ -54,6 +54,7 @@
 | **多邻国 Duolingo** | 游戏化打卡 | 保持每日接触，防断更 |
 | **TV5MONDE Apprendre** | 分级听力 | 免费官方练习 |
 | **Le Conjugueur** | 变位查询 | 网页/App 均有 |
+| **[Word Ladder 法语版](https://getwordladder.com/fr)** | 词汇拼写游戏 | 免费免登录无广告，通过单字母替换巩固高频近形词（A1–B2） |
 | **Pimsleur** 💰 | 听说训练 | 音频跟读法，通勤友好 |
 
 ## ✅ 沉浸阶段建议
